@@ -1,0 +1,9 @@
+{
+  "name": "Bongo Monke Gaming",
+  "build": { "dockerfile": "Dockerfile" },
+  "forwardPorts": [6080],
+  "portsAttributes": {
+    "6080": { "label": "Bongo Monke Gaming Desktop (KasmVNC)", "onAutoForward": "openBrowser" }
+  },
+  "postStartCommand": "bash start-gaming.sh"
+}
