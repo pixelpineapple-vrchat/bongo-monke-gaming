@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Bongo VR
+Comment=Bongo VR - Quest / browser VR
+Exec=falkon /workspaces/bongo-monke-gaming/bongo-vr/index.html
+Icon=applications-games
+Type=Application
+Categories=Game;
