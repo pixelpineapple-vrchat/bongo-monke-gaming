@@ -1,7 +1,7 @@
 # 🦍🎮 Bongo Monke Gaming
 
 Very lightweight gaming desktop in GitHub Codespaces.
-XFCE (light) + KasmVNC browser desktop on port **6080**.
+Openbox (VERY light, ~200MB RAM) + KasmVNC browser desktop on port **6080**.
 
 ## Gaming apps
 - **Steam** — PC games library
@@ -12,6 +12,7 @@ XFCE (light) + KasmVNC browser desktop on port **6080**.
 - **Wine + Winetricks** — Windows apps/games
 - **GameMode + MangoHud** — performance + FPS overlay
 - **OBS Studio, Bottles, Discord** — install script
+- **🦍 Bongo Agent button** — on the desktop, one tap to talk to baby Bongo for help
 - **Falkon browser, VLC, MPV**
 
 ## Use
