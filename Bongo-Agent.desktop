@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Bongo Agent
+Comment=Talk to baby Bongo for help
+Exec=lxterminal -t "Bongo Agent" -e "bash -c '$HOME/bongo-agent-button.sh; exec bash'"
+Icon=utilities-terminal
+Type=Application
+Categories=Game;Utility;
+Terminal=false
