@@ -15,4 +15,5 @@ echo "Bongo Monke Gaming started! Open port 6080 in Ports tab"
 cp -f bongo-agent-button.sh ~/bongo-agent-button.sh 2>/dev/null; chmod +x ~/bongo-agent-button.sh
 mkdir -p ~/Desktop ~/.local/share/applications
 cp -f Bongo-Agent.desktop ~/Desktop/ 2>/dev/null; cp -f Bongo-Agent.desktop ~/.local/share/applications/ 2>/dev/null; chmod +x ~/Desktop/Bongo-Agent.desktop 2>/dev/null
+bash amd-hd8400-tune.sh 2>/dev/null || true
 echo "Apps: Steam, Lutris, RetroArch, Wine, Falkon, VLC"

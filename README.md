@@ -22,6 +22,9 @@ Openbox (VERY light, ~200MB RAM) + KasmVNC browser desktop on port **6080**.
 4. Restart desktop: `bash start-gaming.sh`
 5. Extra apps: `bash install-gaming-apps.sh`
 
+## AMD HD 8400 R3 + Auto GameMode
+Tuned for AMD Radeon HD 8400 / R3 Series: Mesa/RADV drivers, Vulkan, MangoHud FPS overlay, GameMode performance governor auto-on at start (`amd-hd8400-tune.sh`). Steam launch options: `gamemoderun mangohud %command%`
+
 ## Honest monke warning 🍌
 Codespaces has **no GPU**. Retro games, 2D games, browser games and light games run best.
 Heavy 3D / VR games will lag or not run. For real gaming use a real PC/Quest.
